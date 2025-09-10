@@ -21,7 +21,7 @@ Built using **HTML**, **CSS**, and **JavaScript**, powered by the [OpenWeatherMa
 ---
 
 ## 🚀 Live Preview
-👉 [Click Here to View Live Demo](https://your-live-demo-link.netlify.app/)  
+👉 [Click Here to View Live Demo](https://weather-api-one-kappa.vercel.app/)  
 
 ---
 
@@ -36,7 +36,7 @@ Built using **HTML**, **CSS**, and **JavaScript**, powered by the [OpenWeatherMa
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/parmarkrishnaa/weather-app.git
+   git clone https://github.com/parmarkrishnaa/Pr_8_Weather-API.git
    ```
 
 2. Navigate to project folder:
